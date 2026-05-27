@@ -1,6 +1,6 @@
 resource "aws_cloudwatch_event_rule" "daily_trigger" {
   name                = "snapshot-cleanup-schedule"
-  schedule_expression = "rate(2 days)"
+  schedule_expression = "rate(1 day)"
 }
 
 resource "aws_cloudwatch_event_target" "lambda_target" {

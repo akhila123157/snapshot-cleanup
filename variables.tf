@@ -9,3 +9,6 @@ variable "lambda_function_name" {
 variable "sns_email" {
   description = "Email for SNS notifications"
 }
+variable "bucket_name" {
+  default = "snapshot-cleanup-akila-demo"
+}
